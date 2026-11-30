@@ -723,6 +723,87 @@ section h2::after{
 
 }
 
+/*Contact*/
+#contact{
+
+    text-align:center;
+
+}
+
+.contact-description{
+
+    max-width:700px;
+
+    margin:0 auto 60px;
+
+    font-size:1.05rem;
+
+}
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:30px;
+
+}
+
+.contact-card{
+
+    background:var(--surface);
+
+    border:1px solid var(--border);
+
+    border-radius:20px;
+
+    padding:40px 30px;
+
+    transition:.35s;
+
+}
+
+.contact-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:var(--primary);
+
+    box-shadow:0 15px 40px rgba(139,92,246,.20);
+
+}
+
+.contact-icon{
+
+    font-size:2.5rem;
+
+    margin-bottom:20px;
+
+}
+
+.contact-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.contact-card a{
+
+    color:var(--primary);
+
+    word-break:break-word;
+
+    transition:.3s;
+
+}
+
+.contact-card a:hover{
+
+    color:white;
+
+}
+
 /*Profile Card*/
 
 .profile-card{
@@ -770,20 +851,23 @@ section h2::after{
 /*Footer*/
 footer{
 
-    padding:60px 0;
-
-    text-align:center;
+    margin-top:100px;
 
     border-top:1px solid rgba(255,255,255,.08);
 
+    padding:35px 0;
+
+    text-align:center;
+
+    color:var(--text-secondary);
+
 }
 
-footer p{
+footer p:first-child{
 
-    margin-top:10px;
+    margin-bottom:10px;
 
 }
-
 /*Mobile Phone View*/
 
 
