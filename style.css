@@ -255,7 +255,7 @@ nav a:hover{
 }
 
 .hero-image{
-    flex:1;
+    flex:auto;
     display:flex;
     justify-content:center;
 
@@ -808,14 +808,13 @@ section h2::after{
 
 .profile-card{
     width:370px;
-    height:250px;
+    height: 370px;
     border-radius:30px;
     background: #16161D;
     display: flex;
     justify-content: center;
     border:1px solid #2F2F38;
     box-shadow:0 0 45px rgba(139,92,246,.18);
-
 
 }
 
