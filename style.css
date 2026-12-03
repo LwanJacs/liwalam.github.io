@@ -808,7 +808,7 @@ section h2::after{
 
 .profile-card{
     width:370px;
-    height:370px;
+    height:250px;
     border-radius:30px;
     background: #16161D;
     display: flex;
@@ -816,11 +816,12 @@ section h2::after{
     border:1px solid #2F2F38;
     box-shadow:0 0 45px rgba(139,92,246,.18);
 
+
 }
 
 .profile-card img{
     width:300px;
-    height:170px;
+    height:300px;
     object-fit:cover;
     border-radius: 50%;
     border:4px solid var(--primary);
